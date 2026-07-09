@@ -1,0 +1,54 @@
+{
+  "name": "dream-sims-ghana",
+  "version": "1.0.0",
+  "main": "electron/main.js",
+  "description": "Smart Inventory Management System for Ghana",
+  "author": "SIMS Ghana Team",
+  "license": "ISC",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "build": {
+    "appId": "com.simsghana.app",
+    "productName": "Dream Sims Ghana",
+    "directories": {
+      "output": "dist"
+    },
+    "asarUnpack": [
+      "src/vendor/**"
+    ],
+    "files": [
+      "electron/**/*",
+      "src/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "src/assets/brand-icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true
+    }
+  },
+  "devDependencies": {
+    "@electron/rebuild": "^4.0.4",
+    "electron": "^41.8.0",
+    "electron-builder": "^24.13.3"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "exceljs": "^4.4.0",
+    "pdfkit": "^0.15.0",
+    "sql.js": "^1.14.1"
+  }
+}

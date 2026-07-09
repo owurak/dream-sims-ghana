@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+win-unpacked/
+
+# Database (contains real business data - do not commit)
+electron/database/sims.db
+*.db
+*.db-journal
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.cursor/
+*.swp
+
+# Env files
+.env
